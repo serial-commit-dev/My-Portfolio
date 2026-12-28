@@ -475,3 +475,32 @@ a {
     flex-wrap: wrap;
     align-items: center;
 }
+
+/* Social link container in footer */
+.foot-links {
+    margin-top: .75rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Social links in footer */
+.foot-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    transition: all .2s;
+}
+
+/* Social link hover in footer */
+.foot-links a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
